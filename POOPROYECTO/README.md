@@ -1,0 +1,1 @@
+DevStudio S.L. es una aplicación desarrollada en Java bajo el paradigma de la Programación Orientada a Objetos (POO) cuyo objetivo es digitalizar y organizar el motor de gestión interna de una consultora tecnológica.
